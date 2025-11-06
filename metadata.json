@@ -1,5 +1,5 @@
 {
-  "name": "Voxy - Voice Suite",
+  "name": "Copy of Voxy - Voice Suite",
   "description": "An application with text-to-speech and live conversation features, powered by Google Gemini.",
   "requestFramePermissions": [
     "microphone"
